@@ -1,0 +1,10 @@
+{
+    "Auth": true,
+    "Products": true,
+    "Sales": true,
+    "Purchases": true,
+    "Stock": true,
+    "Reports": true,
+    "Subscription": true,
+    "Settings": true
+}
